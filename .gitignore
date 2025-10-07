@@ -1,0 +1,24 @@
+# Dependency folders
+node_modules/
+
+# Build outputs
+dist/
+build/
+
+# Environment
+.env
+
+# Uploads and media
+uploads/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor settings
+.vscode/
+.idea/
+
+
+
+
